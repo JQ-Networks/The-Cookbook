@@ -1,0 +1,54 @@
+<% if (!is_recipe(page)) { %>
+<article class="wrap narrow prose page">
+  <h1><%= page.title %></h1>
+  <%- page.content %>
+</article>
+<% } else {
+  const m = recipe_meta(page);
+  const r = recipe_layout(page);
+  const others = site.posts.sort('date', -1).filter(p => is_recipe(p) && p.path !== page.path
+    && p.categories.some(c => m.categories.includes(c.name))).limit(3);
+%>
+<article class="recipe">
+  <header class="recipe-head wrap">
+    <p class="crumb"><a href="<%- url_for('/') %>">全部菜谱</a>
+      <% page.categories.forEach(c => { %> / <a href="<%- url_for(c.path) %>"><%= c.name %></a><% }) %>
+    </p>
+    <h1><%= page.title %></h1>
+    <% if (m.description) { %><p class="lede"><%= m.description %></p><% } %>
+    <dl class="facts">
+      <% if (m.time) { %><div><dt>用时</dt><dd><%= m.time %></dd></div><% } %>
+      <% if (page.servings) { %><div><dt>份量</dt><dd><%= page.servings %></dd></div><% } %>
+      <% if (m.roles.length) { m.roles.forEach(x => { %><div><dt><%= x.role %></dt><dd><%= x.name %></dd></div><% }) } else if (m.authors.length) { %><div><dt>作者</dt><dd><%= m.authors.join(' & ') %></dd></div><% } %>
+      <div><dt>发布</dt><dd><%= date(page.date, 'YYYY-MM-DD') %></dd></div>
+    </dl>
+    <button class="wake-btn" id="wake-btn" type="button" hidden><i aria-hidden="true"></i><span>保持屏幕常亮</span></button>
+  </header>
+
+  <% if (r.gallery && /<img|<iframe/.test(r.gallery)) { %>
+  <section class="gallery wrap"><%- r.gallery %></section>
+  <% } %>
+
+  <div class="recipe-grid wrap">
+    <% if (r.ingredients) { %>
+    <aside class="ingredients" id="ingredients">
+      <div class="ingredients-card">
+        <div class="ing-head"><h2>配料</h2><button class="link-btn" id="reset-ing" type="button">清空勾选</button></div>
+        <div class="prose ing-list"><%- r.ingredients %></div>
+      </div>
+    </aside>
+    <% } %>
+    <div class="prose steps" id="steps">
+      <% if (r.gallery && !/<img|<iframe/.test(r.gallery)) { %><p class="note">成品图：<%- r.gallery.replace(/<\/?p>/g, '') %></p><% } %>
+      <%- r.body %>
+    </div>
+  </div>
+
+  <% if (others.length) { %>
+  <section class="wrap more">
+    <h2>同类菜谱</h2>
+    <div class="grid"><% others.forEach(post => { %><%- partial('_partial/card', { post }) %><% }) %></div>
+  </section>
+  <% } %>
+</article>
+<% } %>

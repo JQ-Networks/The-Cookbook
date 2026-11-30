@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <% const pageTitle = page.title ? page.title + ' · ' + config.title : (page.category ? page.category + ' · ' + config.title : (page.tag ? page.tag + ' · ' + config.title : config.title)); %>
+  <title><%= pageTitle %></title>
+  <meta name="description" content="<%= page.description || config.description %>">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍳</text></svg>">
+  <%- css('css/style.css') %>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="<%- url_for('/') %>">
+        <span class="brand-mark" aria-hidden="true">🍳</span>
+        <span class="brand-text"><%= config.title %><small><%= config.subtitle %></small></span>
+      </a>
+      <nav class="nav">
+        <% (theme.nav || []).forEach(item => { const ext = /^https?:/.test(item.path); %>
+          <a href="<%- ext ? item.path : url_for(item.path) %>"<%- ext ? ' target="_blank" rel="noopener"' : '' %>><%= item.name %></a>
+        <% }) %>
+      </nav>
+    </div>
+  </header>
+  <main><%- body %></main>
+  <footer class="site-footer">
+    <div class="wrap">© <%= new Date().getFullYear() %> <%= config.title %> · 用 Hexo 生成</div>
+  </footer>
+  <%- js('js/app.js') %>
+</body>
+</html>

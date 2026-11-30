@@ -1,0 +1,7 @@
+<div class="wrap">
+  <section class="hero hero-sm">
+    <p class="crumb"><a href="<%- url_for('/') %>">全部菜谱</a> /</p>
+    <h1><%= page.category || page.tag || '全部菜谱' %></h1>
+  </section>
+  <%- partial('_partial/grid', { showFilters: false, posts: page.posts.sort('date', -1) }) %>
+</div>

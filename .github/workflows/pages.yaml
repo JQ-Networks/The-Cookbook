@@ -3,45 +3,23 @@ name: Pages
 on:
   push:
     branches:
-      - main  # default branch
+      - main
 
 jobs:
   pages:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          token: ${{ secrets.HEXO_DEPLOY }}
-          # If your repository depends on submodule, please see: https://github.com/actions/checkout
-          submodules: recursive
-      - name: Use Node.js 16.x
-        uses: actions/setup-node@v2
-        with:
-          node-version: '16'
-      - name: Cache NPM dependencies
-        uses: actions/cache@v2
-        with:
-          path: node_modules
-          key: ${{ runner.OS }}-npm-cache
-          restore-keys: |
-            ${{ runner.OS }}-npm-cache
+          node-version: '22'
+          cache: npm
       - name: Install Dependencies
-        run: npm install
-      - name: Replace token
-        uses: cschleiden/replace-tokens@v1
-        with:
-          tokenPrefix: '${'
-          tokenSuffix: '}'
-          files: '["_config_theme.yml"]'
-        env:
-          GITALK_CLIENT_ID: ${{ secrets.GITALK_CLIENT_ID }}
-          GITALK_CLIENT_SECRET: ${{ secrets.GITALK_CLIENT_SECRET }}
-      - name: override theme config
-        run: cp _config_theme.yml themes/next/_config.yml
+        run: npm ci
       - name: Build
         run: npm run build
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.HEXO_DEPLOY }}
           publish_dir: ./public

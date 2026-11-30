@@ -1,2 +1,9 @@
 public/
 node_modules/
+db.json
+.deploy*/
+.cache/
+
+# 放还没写成菜谱的照片和笔记，不进 git
+_inbox/*
+!_inbox/README.md

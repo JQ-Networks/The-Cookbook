@@ -1,0 +1,22 @@
+<% const m = recipe_meta(post); %>
+<a class="card" href="<%- url_for(post.path) %>"
+   data-search="<%= m.search %>"
+   data-cats="<%= m.categories.join('|') %>"
+   data-authors="<%= m.authors.join('|') %>"
+   data-time="<%= m.bucket %>">
+  <div class="card-img">
+    <% if (m.cover) { %>
+      <img src="<%- m.cover %>" alt="<%= post.title %>" loading="lazy">
+    <% } else { %>
+      <div class="placeholder" aria-hidden="true"><span><%= post.title.slice(0, 1) %></span></div>
+    <% } %>
+    <% if (m.shortTime) { %><span class="badge-time">⏱ <%= m.shortTime %></span><% } %>
+  </div>
+  <div class="card-body">
+    <h3><%= post.title %></h3>
+    <div class="card-meta">
+      <% m.categories.forEach(c => { %><span class="chip-sm"><%= c %></span><% }) %>
+      <% if (m.authors.length) { %><span class="by">by <%= m.authors.join(' & ') %></span><% } %>
+    </div>
+  </div>
+</a>

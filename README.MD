@@ -18,23 +18,27 @@ Linux: [See This](https://stackoverflow.com/questions/39981828/installing-nodejs
 
 Windows: [See This](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-Install Hexo
+Install dependencies (Node 20+)
 
 ```
-npm install -g hexo
+npm install
 ```
 
 ### Create a new recipe
 
 ``` bash
-$ hexo new "My New Recipe"
+$ npx hexo new "菜名"
 ```
 
 More info: [Writing](https://hexo.io/docs/writing.html)
 
 Edit the MD file in the output.
 
-There is a template [Post模板.md](Post模板.md) under root directory.
+Copy the structure from [Post模板.md](Post模板.md). Photos go in the folder next to the post (`source/_posts/<菜名>/`, created by `hexo new`) and are referenced by file name: `![成品](xxx.jpg)`. Resized WebP versions are generated at build time; originals are kept as-is.
+
+Raw photos and notes for recipes not written yet can be dropped in [_inbox/](_inbox/README.md) (git-ignored).
+
+The site theme lives in [themes/cookbook](themes/cookbook) (no submodule).
 
 ### Publish
 
@@ -49,7 +53,7 @@ git push
 ### Run server
 
 ``` bash
-$ hexo server
+$ npx hexo server
 ```
 
 More info: [Server](https://hexo.io/docs/server.html)
@@ -57,15 +61,9 @@ More info: [Server](https://hexo.io/docs/server.html)
 ### Generate static files
 
 ``` bash
-$ hexo generate
+$ npx hexo generate
 ```
 
 More info: [Generating](https://hexo.io/docs/generating.html)
 
-### Deploy to remote sites
-
-``` bash
-$ hexo deploy
-```
-
-More info: [Deployment](https://hexo.io/docs/one-command-deployment.html)
+Pushing to `main` builds and deploys automatically via GitHub Actions.

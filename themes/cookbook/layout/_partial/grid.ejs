@@ -1,0 +1,39 @@
+<%
+  const all = site.posts.sort('date', -1).filter(p => is_recipe(p));
+  const list = typeof posts !== 'undefined' ? posts : all;
+  const cats = {}; const authors = {}; const times = {};
+  all.forEach(p => {
+    const b = recipe_meta(p).bucket; if (b) times[b] = (times[b] || 0) + 1;
+    p.categories.forEach(c => { cats[c.name] = (cats[c.name] || 0) + 1; });
+    p.tags.forEach(t => { authors[t.name] = (authors[t.name] || 0) + 1; });
+  });
+  const byCount = o => Object.keys(o).sort((a, b) => o[b] - o[a]);
+%>
+<% if (showFilters) { %>
+<section class="filters" id="filters">
+  <label class="search">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.39A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>
+    <input id="q" type="search" placeholder="搜菜名或食材，比如：牛肉、洋葱、土豆" autocomplete="off">
+  </label>
+  <div class="chip-row" data-group="cat">
+    <span class="chip-label">分类</span>
+    <button class="chip active" data-value="">全部</button>
+    <% byCount(cats).forEach(c => { %><button class="chip" data-value="<%= c %>"><%= c %> <em><%= cats[c] %></em></button><% }) %>
+  </div>
+  <div class="chip-row" data-group="time">
+    <span class="chip-label">用时</span>
+    <button class="chip active" data-value="">不限</button>
+    <% ['30 分钟内', '1 小时内', '1–3 小时', '3 小时以上'].filter(t => times[t]).forEach(t => { %><button class="chip" data-value="<%= t %>"><%= t %> <em><%= times[t] %></em></button><% }) %>
+  </div>
+  <div class="chip-row" data-group="author">
+    <span class="chip-label">作者</span>
+    <button class="chip active" data-value="">全部</button>
+    <% byCount(authors).forEach(a => { %><button class="chip" data-value="<%= a %>"><%= a %> <em><%= authors[a] %></em></button><% }) %>
+  </div>
+  <p class="count" id="count">共 <%= all.length %> 道菜</p>
+</section>
+<% } %>
+<section class="grid" id="grid">
+  <% list.forEach(post => { if (is_recipe(post)) { %><%- partial('_partial/card', { post }) %><% } }) %>
+</section>
+<p class="empty" id="empty" hidden>没找到，换个关键词试试？</p>
