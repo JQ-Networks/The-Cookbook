@@ -1,1495 +1,337 @@
-<!DOCTYPE html>
-<html lang="cn">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-<meta name="theme-color" content="#222">
-<meta name="generator" content="Hexo 6.3.0">
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
-  <link rel="mask-icon" href="/images/logo.svg" color="#222">
-
-<link rel="stylesheet" href="/css/main.css">
-
-
-<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
-
-<script id="hexo-configurations">
-    var NexT = window.NexT || {};
-    var CONFIG = {"hostname":"cookbook.jq.mk","root":"/","scheme":"Muse","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":false,"show_result":false,"style":null},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ","hits_stats":" results found in  ms"}},"localsearch":{"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},"path":"search.xml"};
-  </script>
-
-  <meta name="description" content="Recipies and Ingredients">
-<meta property="og:type" content="website">
-<meta property="og:title" content="The Cookbook">
-<meta property="og:url" content="http://cookbook.jq.mk/index.html">
-<meta property="og:site_name" content="The Cookbook">
-<meta property="og:description" content="Recipies and Ingredients">
-<meta property="og:locale">
-<meta property="article:author" content="Multi">
-<meta name="twitter:card" content="summary">
-
-<link rel="canonical" href="http://cookbook.jq.mk/">
-
-
-<script id="page-configurations">
-  // https://hexo.io/docs/variables.html
-  CONFIG.page = {
-    sidebar: "",
-    isHome : true,
-    isPost : false,
-    lang   : 'cn'
-  };
-</script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
   <title>The Cookbook</title>
+  <meta name="description" content="Recipes and Ingredients">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍳</text></svg>">
   
-
-
-
-
-
-
-  <noscript>
-  <style>
-  .use-motion .brand,
-  .use-motion .menu-item,
-  .sidebar-inner,
-  .use-motion .post-block,
-  .use-motion .pagination,
-  .use-motion .comments,
-  .use-motion .post-header,
-  .use-motion .post-body,
-  .use-motion .collection-header { opacity: initial; }
-
-  .use-motion .site-title,
-  .use-motion .site-subtitle {
-    opacity: initial;
-    top: initial;
-  }
-
-  .use-motion .logo-line-before i { left: initial; }
-  .use-motion .logo-line-after i { right: initial; }
-  </style>
-</noscript>
-
-<!-- hexo injector head_end start -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
-<!-- hexo injector head_end end --></head>
-
-<body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
-    <div class="headband"></div>
-
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar">
-      <span class="toggle-line toggle-line-first"></span>
-      <span class="toggle-line toggle-line-middle"></span>
-      <span class="toggle-line toggle-line-last"></span>
-    </div>
-  </div>
-
-  <div class="site-meta">
-
-    <a href="/" class="brand" rel="start">
-      <span class="logo-line-before"><i></i></span>
-      <h1 class="site-title">The Cookbook</h1>
-      <span class="logo-line-after"><i></i></span>
-    </a>
-  </div>
-
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
-  </div>
-</div>
-
-
-
-
-<nav class="site-nav">
-  <ul id="menu" class="main-menu menu">
-        <li class="menu-item menu-item-home">
-
-    <a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a>
-
-  </li>
-        <li class="menu-item menu-item-archives">
-
-    <a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives</a>
-
-  </li>
-      <li class="menu-item menu-item-search">
-        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>Search
-        </a>
-      </li>
-  </ul>
-</nav>
-
-
-
-  <div class="search-pop-overlay">
-    <div class="popup search-popup">
-        <div class="search-header">
-  <span class="search-icon">
-    <i class="fa fa-search"></i>
-  </span>
-  <div class="search-input-container">
-    <input autocomplete="off" autocapitalize="off"
-           placeholder="Searching..." spellcheck="false"
-           type="search" class="search-input">
-  </div>
-  <span class="popup-btn-close">
-    <i class="fa fa-times-circle"></i>
-  </span>
-</div>
-<div id="search-result">
-  <div id="no-result">
-    <i class="fa fa-spinner fa-pulse fa-5x fa-fw"></i>
-  </div>
-</div>
-
-    </div>
-  </div>
-
-</div>
-    </header>
-
-    
-  <div class="back-to-top">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
-
-
-    <main class="main">
-      <div class="main-inner">
-        <div class="content-wrap">
-          
-
-          <div class="content index posts-expand">
-            
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2023/09/04/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%ADrev2/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2023/09/04/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%ADrev2/" class="post-title-link" itemprop="url">日式牛肉饭rev2</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2023-09-04 19:11:27 / Modified: 23:39:40" itemprop="dateCreated datePublished" datetime="2023-09-04T19:11:27+00:00">2023-09-04</time>
-            </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E6%97%A5%E6%96%99/" itemprop="url" rel="index"><span itemprop="name">日料</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: JQ</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%ADrev2/46E4C79B-BEA8-4B61-B825-69B1B2408B15_1_105_c.jpeg" alt="日式牛肉饭rev2"></p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>45 分钟 (含煮饭)</p>
-<p>15 分钟（不含煮饭）</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>火锅肥牛片 500g，提前解冻</li>
-<li>洋葱半个</li>
-<li>油葱酥 10g</li>
-<li>味啉 15 ml</li>
-<li>清酒 （或者白料酒） 50 ml</li>
-<li>万字酱油 约 20 ml，依据口味添加</li>
-<li>鲣鱼粉 （Hondashi Powder）5g，依据口味添加</li>
-<li>日式拌饭撒料 可选</li>
-<li>西兰花胡萝卜配菜 可选</li>
-</ol>
-<h3 id="额外工具"><a href="#额外工具" class="headerlink" title="额外工具"></a>额外工具</h3><p>煮面漏网<br><img src="/../images/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%AD/6e6776e7c12f189e2cbd979b9bdb2426.jpg" alt="煮面漏网"></p>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    煮饭               :crit, c, 00:00,45m
-    备菜               :crit, a, 00:30,5m
-    煮菜               :crit, b, after a, 10m
-  
-
-    section Detailed View
-    切洋葱             :a1, 00:30, 5m
-    洗切西兰花          :b1, 00:30, 5m
-    烧水并调味          :a2, 00:30, 5m
-    煮洋葱             :a3, after a2, 5m
-    煮肥牛             :a4, after a2 a3, 5m
-    微波炉加热西兰花     :b2, after b1, 2m</pre>
-
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><ol>
-<li>洋葱切丝备用。</li>
-<li>西兰花保留花洗净，胡萝卜去皮切片。</li>
-<li>西兰花胡萝卜放入碗中，盖盖微波炉大火加热1.5分钟，至半生即可。注意余热会让菜花继续变熟，可以盖盖焖一会再拿出来。如果还是太生可以改为2分钟。</li>
-<li>烧水，锅建议深一点但是口径不要太大，适合使用小奶锅。</li>
-<li>在煮牛肉的锅中加入味啉，清酒，万字酱油，鲣鱼粉。不用等水开，直接加入洋葱和油葱酥，开锅后继续等5分钟。</li>
-<li>提前装好米饭碗。</li>
-<li>使用煮面漏网，加入少量肥牛，放入煮牛肉的锅中不断用筷子搅动，约30秒即可出锅装碗。此时洋葱在汤中，漏网下面，不要急着捞。</li>
-<li>重复步骤7，直到牛肉煮完。</li>
-<li>捞一些锅里的洋葱装碗。</li>
-<li>撇去煮锅上层浮沫，取一定量底汤浇入碗中。也可以大火开锅时从中间捞取清汤。</li>
-<li>将配菜加入米饭碗中，摆盘即可食用。</li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2023/01/27/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2023/01/27/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/" class="post-title-link" itemprop="url">慢煮牛仔骨</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2023-01-27 01:23:49" itemprop="dateCreated datePublished" datetime="2023-01-27T01:23:49+00:00">2023-01-27</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2023-09-04 23:39:40" itemprop="dateModified" datetime="2023-09-04T23:39:40+00:00">2023-09-04</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E7%82%96%E8%8F%9C/" itemprop="url" rel="index"><span itemprop="name">炖菜</span></a>
-                </span>
-                  , 
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E7%82%96%E8%8F%9C/%E8%A5%BF%E9%A4%90/" itemprop="url" rel="index"><span itemprop="name">西餐</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: 77</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.19.jpeg" alt="成品"></p>
-<h2 id="一图流"><a href="#一图流" class="headerlink" title="一图流"></a>一图流</h2><p><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/2023-01-27%2001.28.16.jpg" alt="77出品"></p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>4 小时</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>English cut beef short rib 竖切牛仔骨 1000g。</li>
-<li>西芹，胡萝卜，西红柿各 1 个。</li>
-<li>红酒 100 ml。</li>
-<li>Rosemary（迷迭香），Thyme（百里香）各少许。</li>
-<li>Beef Stock 牛骨汤 1L。</li>
-<li>盐，黑胡椒依据口味添加。</li>
-<li>摆盘可选用甜味水果，如苹果，橙子。</li>
-</ol>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    备菜               :crit, a, 00:00, 30m
-    烤箱               :crit, b, after a, 3h
-    收尾               :crit, c, after b, 5m
-
-    section Detailed View
-    预处理             :a1, 00:00, 15m
-    煎牛仔骨           :a2, after a1, 5m
-    熬制底汤           :a3, after a2, 10m
-    烤箱处理           :b1, after a, 3h
-    收汁              :c1, after b, 5m</pre>
-
-<h3 id="图文步骤"><a href="#图文步骤" class="headerlink" title="图文步骤"></a>图文步骤</h3><ol>
-<li>盐和黑胡椒腌制牛仔骨 10 分钟。<br><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.30.jpeg" alt="腌制"></li>
-<li>西芹，胡萝卜切段备用，西红柿去皮切块备用。</li>
-<li>取一平底锅，油温 6 成热下入牛仔骨，煎至外表焦化，取出备用。<br><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.29.jpeg" alt="煎至焦化"><br><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.28.jpeg" alt="焦化完成"></li>
-<li>另取一锅，放入切好的西芹，胡萝卜，西红柿，炒制西红柿化开，然后加水没过。<br><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.27.jpeg" alt="蔬菜乱炖"><br><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.26.jpeg" alt="乱炖完成"></li>
-<li>开锅后加入红酒，Rosemary 和 Thyme，煮两三分钟。<br><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.25.jpeg" alt="加入香草"></li>
-<li>烤箱预热 $ 275 \degree F$ &#x2F; $135\degree C$。</li>
-<li>换一口深一点的锅，加入煎好的牛仔骨，加入牛骨汤，盖盖煮一小会，无需开锅。<br><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.24.jpeg" alt="加入牛肉"></li>
-<li>锅带盖放入烤箱，定时 3h。</li>
-<li>3h 后取出牛仔骨，过滤汤汁，去除上层油脂，小火收汁成酱。</li>
-<li>将酱汁淋在装盘的牛仔骨上即可食用。<br><img src="/../images/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/photo_2023-01-27%2001.25.17.jpeg" alt="收汁"></li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2023/01/27/%E6%B0%B4%E6%B5%B4%E4%BA%94%E5%88%86%E7%86%9F%E7%89%9B%E6%8E%92/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2023/01/27/%E6%B0%B4%E6%B5%B4%E4%BA%94%E5%88%86%E7%86%9F%E7%89%9B%E6%8E%92/" class="post-title-link" itemprop="url">水浴五分熟牛排</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2023-01-27 00:00:00" itemprop="dateCreated datePublished" datetime="2023-01-27T00:00:00+00:00">2023-01-27</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2023-09-04 23:39:40" itemprop="dateModified" datetime="2023-09-04T23:39:40+00:00">2023-09-04</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E8%A5%BF%E9%A4%90/" itemprop="url" rel="index"><span itemprop="name">西餐</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: JQ</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E6%B0%B4%E6%B5%B4%E4%BA%94%E5%88%86%E7%86%9F%E7%89%9B%E6%8E%92/E96A526B-EF75-4DBD-9169-C65534D665FF_1_105_c.jpeg" alt="成品"><br><img src="/../images/%E6%B0%B4%E6%B5%B4%E4%BA%94%E5%88%86%E7%86%9F%E7%89%9B%E6%8E%92/E79AA30D-30EA-4E5E-ABE5-07D8EAE25466_1_105_c.jpeg" alt="成品2"></p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>2 小时</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>牛排一块，可以选择 Rib Eye （肋眼牛排），New York Strip （不知道叫啥），带不带骨头皆可，水浴不会出现带骨头不好煎熟的问题。</li>
-<li>Rosemary （迷迭香） 一棵。</li>
-<li>黄油一块。</li>
-<li>蒜两瓣。</li>
-<li>盐少许，海盐更佳。</li>
-<li>现磨黑椒依据个人口味添加，可以用黑椒粉替代。现磨黑椒味道更浓。</li>
-<li>(可选)配菜，可以用 Asparagus（芦笋）&#x2F;西兰花&#x2F;玉米粒&#x2F;胡萝卜等等。芦笋直接炒熟，其他蒸熟&#x2F;煮熟即可。</li>
-</ol>
-<h2 id="额外工具"><a href="#额外工具" class="headerlink" title="额外工具"></a>额外工具</h2><p><img src="/../images/%E6%B0%B4%E6%B5%B4%E4%BA%94%E5%88%86%E7%86%9F%E7%89%9B%E6%8E%92/0DCEAB22-B1D5-4C76-B1B8-6B68C923DD35_1_105_c.jpeg" alt="工具图1"><br><img src="/../images/%E6%B0%B4%E6%B5%B4%E4%BA%94%E5%88%86%E7%86%9F%E7%89%9B%E6%8E%92/A20E9AE5-C1F4-43BB-83F4-DBD079BD7DFA_1_105_c.jpeg" alt="工具图2"></p>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    预处理              :crit, a, 00:00, 10m
-    水浴               :crit, b, after a, 2h
-    上锅煎               :crit, c, after b, 5m
-
-    section Detailed View
-    装袋             :a1, 00:00, 10m
-    55度水浴         :b1, after a, 2h
-    每面煎至焦化，约30秒至1分钟 :c1, after b, 5m</pre>
-
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><ol>
-<li>牛排两面撒盐和黑胡椒，与黄油、蒜、Rosemary 一起放入真空袋中抽真空备用。</li>
-<li>水浴锅开到 $55\degree C$，冷水放入牛排，至水温恒定后水浴 2h。</li>
-<li>水浴过程中检查一下黄油是否分散，如果不够分散可以手动挤一挤黄油。</li>
-<li>水浴完成后取出牛排，其余部分丢弃。</li>
-<li>取一平底锅烧热油，7成热下牛排，每面煎30秒至1分钟，至表面完全焦化。建议单独将侧面也煎一下，侧面油脂较多，提升香味。</li>
-<li>加入配菜即可食用。</li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2023/01/24/%E8%8A%92%E6%9E%9C%E5%93%88%E7%93%A6%E9%82%A3%E8%BE%A3%E9%85%B1%E9%B8%A1%E8%83%B8/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2023/01/24/%E8%8A%92%E6%9E%9C%E5%93%88%E7%93%A6%E9%82%A3%E8%BE%A3%E9%85%B1%E9%B8%A1%E8%83%B8/" class="post-title-link" itemprop="url">芒果哈瓦那辣酱鸡胸</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2023-01-24 20:08:19" itemprop="dateCreated datePublished" datetime="2023-01-24T20:08:19+00:00">2023-01-24</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2023-09-04 23:39:40" itemprop="dateModified" datetime="2023-09-04T23:39:40+00:00">2023-09-04</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E5%A2%A8%E8%A5%BF%E5%93%A5%E8%8F%9C/" itemprop="url" rel="index"><span itemprop="name">墨西哥菜</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Recipe: Sheron</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p>有空再拍</p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>0.5 小时 （处理+烤制鸡胸约 25 分钟，制作酱汁约 10 分钟）</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>鸡胸肉（换成鸡翅鸡腿也完全 ok）</li>
-<li>蒜粉</li>
-<li>洋葱粉</li>
-<li>芒果哈瓦那辣酱 Mango Habanero Sauce</li>
-<li>黄油</li>
-<li>糖（备选）</li>
-<li>辣椒粉（备选）</li>
-</ol>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    预制    :crit, a, 00:00, 25m
-    制作    :crit, b, 00:20, 10m
-
-    section 预制
-    预处理           :a1, 00:00, 5m
-    烤鸡胸           :a2, after a1, 20m
-
-    section 制作
-    混合酱汁        :b1, 00:20, 5m
-    加热           :b2, after b1, 5m</pre>
-
-<p>注：该流程图展示的是「一次性制作」的流程，实操中可在预制阶段制作大量烤鸡胸冷藏，食用时直接参考制作阶段。</p>
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><h4 id="预制"><a href="#预制" class="headerlink" title="预制"></a>预制</h4><ol>
-<li>鸡胸肉切成鸡柳串大小，如果买回来的已经是条装就不用切了</li>
-<li>鸡胸肉放进烤盘，撒蒜粉和洋葱粉均匀涂抹双面</li>
-<li>烤箱 400 华氏度加热约 20 分钟，如果鸡胸切得比较厚，可以中间进行一次反面</li>
-<li>20 分钟后从烤箱里拿出来，留下本次要吃的分量，剩下的放入冰箱；冷藏可以保存接近一个周，但如果一时半会用不上还是建议冷冻</li>
-</ol>
-<h4 id="制作"><a href="#制作" class="headerlink" title="制作"></a>制作</h4><ol>
-<li>很多黄油热锅，然后往锅里加芒果哈瓦那辣酱</li>
-<li>根据自己的口味对哈瓦那辣酱进行调味：大多数情况下，想要接近餐馆的口感，至少要加入一部分糖调味；以笔者使用的 Whole Foods 贴牌 Mango Habanero Coconut Sauce 为例，原本的酱汁不够辣，还要加入辣椒粉，不建议使用美国本土的辣椒粉，不够辣，但也别加五香粉之类的，花椒孜然什么的加进芒果酱里味道非常怪。</li>
-<li>待酱汁加热到透明琥珀色后加入鸡胸肉，均匀加热几分钟即可</li>
-</ol>
-<p>注：不建议将这一步得到的鸡胸芒果酱混合物放入冰箱冷藏，因为芒果酱会让鸡胸出汁流失水分；酱汁冷却后色泽会变浑浊，生吃口感会变差</p>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2022/12/28/%E6%91%87%E6%91%87%E7%BE%8A%E8%85%BF/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2022/12/28/%E6%91%87%E6%91%87%E7%BE%8A%E8%85%BF/" class="post-title-link" itemprop="url">摇摇羊腿</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2022-12-28 06:34:32" itemprop="dateCreated datePublished" datetime="2022-12-28T06:34:32+00:00">2022-12-28</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2022-12-29 00:32:20" itemprop="dateModified" datetime="2022-12-29T00:32:20+00:00">2022-12-29</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E7%83%A7%E7%83%A4/" itemprop="url" rel="index"><span itemprop="name">烧烤</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: 77</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E6%91%87%E6%91%87%E7%BE%8A%E8%85%BF/7B9957AF-78C6-486C-8670-E5AE5F456E6B_1_105_c.jpeg" alt="烤好成品"></p>
-<div class="video-container"><iframe src="https://www.youtube.com/embed/NZGJpfv48mk" frameborder="0" loading="lazy" allowfullscreen></iframe></div>
-
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>2 小时制作<br>12 小时等待</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>羊腿 4 根。</li>
-<li>紫洋葱 1 个。</li>
-<li>姜 100g。</li>
-<li>料酒 200 ml。</li>
-<li>生抽 40 ml，约和料酒5：1。</li>
-<li>小米椒 3 个。</li>
-</ol>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    预处理                      :crit, a, 00:00, 15m
-    腌制                        :crit, b, after a, 12h
-    烤制                        :crit, c, after b, 50m
-
-    section Detailed View
-    切洋葱/姜                   :a1, 00:00, 5m
-    打碎原料                    :a2, after a1, 5m
-    洗净羊腿                    :a3, 00:00, 5m
-    装袋腌制                    :a4, after a2 a3, 5m
-  
-    取出羊腿装烤盘               :c1, after b, 5m
-    350℉ 烤 30分钟              :c2, after c1, 30m
-    翻面，350℉ 烤 15分钟         :c3, after c2, 15m
-    500℉ 烤 5分钟上脆            :c4, after c3, 5m</pre>
-
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><ol>
-<li>准备新鲜羊腿 4 个，最好不要买泡在血水中的那种，会比较腥臭。干燥保存的羊腿没有什么异味。</li>
-<li>紫洋葱 1 个，去外皮切四瓣备用。</li>
-<li>姜一大块约 100g，去皮备用。</li>
-<li>洋葱和姜加入搅拌机，倒入一半高度料酒，再倒入约料酒 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.816ex;" xmlns="http://www.w3.org/2000/svg" width="1.795ex" height="2.773ex" role="img" focusable="false" viewBox="0 -864.9 793.6 1225.5" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><path id="MJX-1-TEX-N-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"></path><path id="MJX-1-TEX-N-35" d="M164 157Q164 133 148 117T109 101H102Q148 22 224 22Q294 22 326 82Q345 115 345 210Q345 313 318 349Q292 382 260 382H254Q176 382 136 314Q132 307 129 306T114 304Q97 304 95 310Q93 314 93 485V614Q93 664 98 664Q100 666 102 666Q103 666 123 658T178 642T253 634Q324 634 389 662Q397 666 402 666Q410 666 410 648V635Q328 538 205 538Q174 538 149 544L139 546V374Q158 388 169 396T205 412T256 420Q337 420 393 355T449 201Q449 109 385 44T229 -22Q148 -22 99 32T50 154Q50 178 61 192T84 210T107 214Q132 214 148 197T164 157Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mfrac"><g data-mml-node="mn" transform="translate(220,394) scale(0.707)"><use data-c="31" xlink:href="#MJX-1-TEX-N-31"></use></g><g data-mml-node="mn" transform="translate(220,-345) scale(0.707)"><use data-c="35" xlink:href="#MJX-1-TEX-N-35"></use></g><rect width="553.6" height="60" x="120" y="220"></rect></g></g></g></svg></mjx-container> 的生抽。</li>
-<li>将所有材料搅拌至没有大块即可，不需要非常精细。</li>
-<li>取一个大号可封口食品袋，放入洗好的羊腿，再倒入搅拌好的腌料，挤出袋中空气，放入冰箱腌制 12 小时。注意，食品袋可能漏水，建议垫个盘子或者塑料盒。</li>
-<li>12 小时后，准备一个烤盘，铺上锡箔纸，将羊腿平行摆放，留有一定间距。烤箱预热 350℉ （约 180℃ ）。选择 bake 而不是 broil。</li>
-<li>预热完毕后放入羊腿，烤 30-40 分钟后翻面，再烤 15 分钟至两面完全熟透且完全变色。翻面标准是羊腿上面完全没有粉色。</li>
-<li>再次翻面，将烤箱设置为 broil，500℉ (260℃)或更高烤制 5 分钟即可出炉。</li>
-<li>摇摇羊腿制作：将烤羊腿晾凉至不烫手，放入干净的食品袋，加入烤串料，摇动至羊腿均匀沾上烤串料即可食用。</li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2022/12/22/%E7%AB%B9%E7%AC%99%E5%86%AC%E7%93%9C%E6%8E%92%E9%AA%A8%E6%B1%A4/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2022/12/22/%E7%AB%B9%E7%AC%99%E5%86%AC%E7%93%9C%E6%8E%92%E9%AA%A8%E6%B1%A4/" class="post-title-link" itemprop="url">竹笙冬瓜排骨汤</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2022-12-22 08:29:42 / Modified: 09:07:01" itemprop="dateCreated datePublished" datetime="2022-12-22T08:29:42+00:00">2022-12-22</time>
-            </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E7%82%96%E6%B1%A4/" itemprop="url" rel="index"><span itemprop="name">炖汤</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: 77</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E7%AB%B9%E7%AC%99%E5%86%AC%E7%93%9C%E6%8E%92%E9%AA%A8%E6%B1%A4/5A0752BC-EF10-4037-A786-EA3F1F90D052_1_105_c.jpeg" alt="排骨汤"></p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>约 1.5 小时 （高压锅约 1 小时 20 分钟，普通锅约 2 小时）</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>小排骨 500g。可选棒骨&#x2F;扇骨。</li>
-<li>冬瓜 500g。</li>
-<li>竹笙一袋。</li>
-<li>大葱一根。</li>
-<li>姜 50g，切成正方体丁。 </li>
-<li>白胡椒粉适量，盐按口味添加，味精少量。</li>
-</ol>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    备菜               :crit, a, 00:00, 30m
-    炒排骨             :crit, b, after a, 10m
-    炖汤               :crit, c, after b, 45m
-
-    section Detailed View
-    洗排骨             :a1, 00:00, 5m
-    洗竹笙             :a2, 00:00, 5m
-    洗/切冬瓜           :a3, 00:00, 5m
-    洗/切葱姜           :a4, 00:00, 5m
-    泡排骨              :a5, after a1, 20m
-    沥干排骨            :a6, after a5, 5m
-
-    炒排骨              :b1, after a6, 10m
-    烧水                :b2, after a6, 5m
-    下排骨，姜，葱        :b3, after b1 b2, 1m
-    高压锅炖 20 分钟，普通锅炖 40 分钟        :b4, after b1 b2, 30m
-    下竹笙，冬瓜          :b5, after b4, 1m
-    开盖炖 15 分钟           :b6, after b4, 15m</pre>
-
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><ol>
-<li>排骨泡水，洗净血水，控干备用。</li>
-<li>葱切段，留少部分葱青切成葱花备用。</li>
-<li>姜切成小块备用，可以适当多放姜。</li>
-<li>竹笙去掉全部絮状部分，去除尾部的硬梗，泡水备用。未处理好的竹笙炖汤会有洗洁精味。</li>
-<li>平底锅热锅冷油，下锅适量排骨，中火将排骨两面煎至焦化，锅不够大可以分批处理，切勿一锅放超过一层排骨。</li>
-<li>深锅&#x2F;高压锅烧水，放入葱姜，排骨，盖盖炖 20 （高压锅）&#x2F; 40 （普通锅）分钟。</li>
-<li>加入盐和白胡椒和味精调味，然后加入竹笙和冬瓜，炖 10-15 分钟即可出锅。</li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2022/12/22/%E6%B5%B7%E9%B2%9C%E6%84%8F%E9%9D%A2/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2022/12/22/%E6%B5%B7%E9%B2%9C%E6%84%8F%E9%9D%A2/" class="post-title-link" itemprop="url">海鲜意面</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2022-12-22 04:17:24" itemprop="dateCreated datePublished" datetime="2022-12-22T04:17:24+00:00">2022-12-22</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2023-09-04 23:39:40" itemprop="dateModified" datetime="2023-09-04T23:39:40+00:00">2023-09-04</time>
-              </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E9%9D%A2%E9%A3%9F/" itemprop="url" rel="index"><span itemprop="name">面食</span></a>
-                </span>
-                  , 
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E9%9D%A2%E9%A3%9F/%E8%A5%BF%E9%A4%90/" itemprop="url" rel="index"><span itemprop="name">西餐</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: 77</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E6%B5%B7%E9%B2%9C%E6%84%8F%E9%9D%A2/2B25959D-B7DE-4BB0-93C8-336C3ABB16AD.jpg" alt="盘中版本"><br><img src="/../images/%E6%B5%B7%E9%B2%9C%E6%84%8F%E9%9D%A2/701A17D3-43F2-412A-A045-F42A641254BB.jpg" alt="端锅版本"></p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>1 小时</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>鱿鱼须 50g。</li>
-<li>贻贝和蛤（Mussels and clams）各约 5 个。</li>
-<li>鲜虾 100g，可以用虾仁。</li>
-<li>青红椒 50g。</li>
-<li>洋葱半个。</li>
-<li>樱桃番茄10个&#x2F;大番茄一个。</li>
-<li>蒜两瓣，切末。</li>
-<li>白葡萄酒 50ml。</li>
-<li>罗勒叶 （Basil）适量。</li>
-<li>新鲜的粉状帕玛森芝士（Parmesan） 30g。</li>
-</ol>
-<p><img src="/../images/%E6%B5%B7%E9%B2%9C%E6%84%8F%E9%9D%A2/6H65C.webp" alt="Parmesan"></p>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    备菜               :crit, a, 00:00, 30m
-    烩面               :crit, b, after a, 20m
-
-    section Detailed View
-    煮意面             :a1, 00:00, 15m
-    煮熟所有贝类        :a2, 00:00, 15m
-    贝类去壳           :a3, after a2, 15m
-    收汁               :a4, after a2, 10m
-    新鲜虾去壳          :a5, 00:00, 10m
-    罗勒切成末          :a6, 00:00, 2m
-    青红椒切丝          :a7, 00:00, 2m
-    番茄切丁            :a8, 00:00, 2m
-    蒜切成末            :a9, 00:00, 2m
-
-    炒蒜，洋葱，番茄           :b1, after a1 a2 a3 a4 a5 a6, 5m
-    加入意面，贝类             :b2, after b1, 5m
-    加入煮完贝类的汁，白葡萄酒   :b3, after b2, 1m
-    加入虾仁，煮至断生          :b4, after b3, 5m
-    加入青红椒                :b5, after b4, 1m
-    煮两分钟                 :b6, after b5, 2m
-    加入 Parmesan 粉         :b7, after b6, 1m
-    搅匀出锅                 :b8, after b7, 1m
-    撒罗勒叶                 :b9, after b7, 1m</pre>
-
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><ol>
-<li>意面提前煮好，开水下锅煮约7-15分钟，根据面的种类和粗细以及所需口感控制。这一步建议煮至微硬，煮熟但是略硬。煮好沥干备用。</li>
-<li>贝类洗刷干净表面，提前吐好沙，准备一个煮锅加入刚好没过贝类的水，煮10-15分钟。</li>
-<li>贝类出锅，撬开所有贝壳，去掉内脏，取出贝肉备用。煮完贝类的水取出一部分继续收汁备用。</li>
-<li>新鲜的虾去头去壳去虾线，可以用虾仁替代但是风味有所损失。</li>
-<li>蒜切成末备用。</li>
-<li>罗勒切末备用。</li>
-<li>青红椒去瓤切丝备用。</li>
-<li>番茄切成丁备用。</li>
-<li>取一平底锅，热锅冷用，下入蒜，洋葱，炒香，再下入番茄，继续炒香。</li>
-<li>加入煮好沥干意面和贝类，生虾仁，加入收完汁的煮贝水，白葡萄酒，煮 5 分钟至虾仁断生。</li>
-<li>加入青红椒，搅拌一下再煮一两分钟。</li>
-<li>加入 Parmesan 粉末，轻轻搅拌均匀出锅，撒上罗勒叶即可食用。</li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2022/12/15/%E8%91%B1%E7%88%86%E7%BE%8A%E8%82%89/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2022/12/15/%E8%91%B1%E7%88%86%E7%BE%8A%E8%82%89/" class="post-title-link" itemprop="url">葱爆羊肉</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2022-12-15 07:50:06 / Modified: 08:10:02" itemprop="dateCreated datePublished" datetime="2022-12-15T07:50:06+00:00">2022-12-15</time>
-            </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E7%82%92%E8%8F%9C/" itemprop="url" rel="index"><span itemprop="name">炒菜</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: 77</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E8%91%B1%E7%88%86%E7%BE%8A%E8%82%89/1DD87FC7-3003-49C4-BA3E-E3D12B978E86_1_105_c.jpeg" alt="Alt text"></p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>20 分钟</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>羊肉片 500g，提前解冻。</li>
-<li>大葱 500g，歇着切成段，每段约 2-3 cm。</li>
-<li>姜 10g，切丝。</li>
-<li>花椒 5g，青花椒大红袍花椒均可。</li>
-<li>白糖 5g，生抽适量，依据口味调节，十三香粉（可用孜然粉替代）适量，料酒10ml，白胡椒粉适量。</li>
-</ol>
-<p><img src="/../images/%E8%91%B1%E7%88%86%E7%BE%8A%E8%82%89/74CAEBE0-084F-46E9-9868-22449F2FB3DD_1_105_c.jpeg" alt="Alt text"></p>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    备菜               :crit, a, 00:00, 5m
-    炒菜               :crit, b, after a, 15m
-
-    section Detailed View
-    洗葱/切葱段             :a1, 00:00, 5m
-    洗姜/切姜丝             :a2, 00:00, 5m
-    爆香姜/花椒             :a3, after a2, 2m
-    炒羊肉片至出水           :a4, after a3, 5m
-    加入调料，搅匀起锅        :a5, after a4, 2m
-    另起锅炒葱爆香           :a6, after a5, 3m
-    加入炒好羊肉，继续翻炒收汁 :a7, after a6, 3m</pre>
-
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><ol>
-<li>提前解冻羊肉片。</li>
-<li>大葱洗净去根斜向切成葱段，约 2-3 cm 长。</li>
-<li>姜洗净去皮切成细丝。</li>
-<li>热锅热油，加入姜丝和花椒，爆香。</li>
-<li>加入羊肉片，炒至羊肉片完全熟透，并且不再出水。</li>
-<li>加入糖，料酒，生抽，十三香，白胡椒粉，搅拌均匀，起锅。</li>
-<li>不用洗锅，重新倒油，至油温6成热加入葱段，继续爆香至葱完全缩水。</li>
-<li>加入炒好的羊肉片，搅拌均匀，检查一下调味即可出锅。</li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2022/12/10/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%AD/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2022/12/10/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%AD/" class="post-title-link" itemprop="url">日式牛肉饭</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2022-12-10 22:43:09 / Modified: 23:04:07" itemprop="dateCreated datePublished" datetime="2022-12-10T22:43:09+00:00">2022-12-10</time>
-            </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E6%97%A5%E6%96%99/" itemprop="url" rel="index"><span itemprop="name">日料</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: JQ</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%AD/9B6F14D0-8013-4BFF-9B0C-DE1F84AE61CF_1_105_c.jpeg" alt="成品1"><br><img src="/../images/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%AD/677BE5E2-F20C-4724-A81E-8CA725D63C9C_1_105_c.jpeg" alt="成品2"></p>
-<p>注：照烧鸡腿部分不在此菜谱中，请参考日式煎鸡腿。</p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>20 分钟</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>火锅肥牛片 500g，提前解冻</li>
-<li>洋葱半个</li>
-<li>味啉 15 ml</li>
-<li>清酒 （或者白料酒） 50 ml</li>
-<li>万字酱油 约 20 ml，依据口味添加</li>
-<li>鲣鱼粉 （Hondashi Powder）5g</li>
-<li>日式拌饭撒料 可选</li>
-<li>西兰花胡萝卜配菜 可选</li>
-</ol>
-<h3 id="额外工具"><a href="#额外工具" class="headerlink" title="额外工具"></a>额外工具</h3><p>煮面漏网<br><img src="/../images/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%AD/6e6776e7c12f189e2cbd979b9bdb2426.jpg" alt="煮面漏网"></p>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    备菜               :crit, a, 00:00,5m
-    煮菜               :crit, b, after a, 15m
-    
-
-    section Detailed View
-    切洋葱             :a1, 00:00, 5m
-    烧水              :a2, after a1, 5m
-    炒洋葱            :a3, after a1, 5m
-    煮肥牛             :a4, after a2 a3, 10m
-    用另一个锅焯配菜     :a5, after a2, 5m</pre>
-
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><ol>
-<li>洋葱切丝，用炒锅翻炒均匀备用。</li>
-<li>烧两锅水，一锅用来煮牛肉，一锅用来焯配菜。煮牛肉的锅建议深一点但是口径不要太大，适合使用小奶锅。蔬菜烫约1分钟即可出锅。</li>
-<li>在煮牛肉的锅中加入味啉，清酒，万字酱油，鲣鱼粉。</li>
-<li>使用煮面漏网，加入少量炒好洋葱，再加入少量肥牛，放入煮牛肉的锅中不断用筷子搅动，约30秒即可出锅。</li>
-<li>重复步骤 4，直到洋葱和牛肉用完。</li>
-<li>撇去煮锅上层浮沫，取一定量底汤备用。</li>
-<li>米饭上铺好肥牛，点缀配菜，浇上底汤，撒上拌饭撒料即可食用。</li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="cn">
-    <link itemprop="mainEntityOfPage" href="http://cookbook.jq.mk/2022/12/10/%E9%BB%91%E6%A4%92%E7%89%9B%E4%BB%94%E9%AA%A8/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Multi">
-      <meta itemprop="description" content="Recipies and Ingredients">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="The Cookbook">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2022/12/10/%E9%BB%91%E6%A4%92%E7%89%9B%E4%BB%94%E9%AA%A8/" class="post-title-link" itemprop="url">黑椒牛仔骨</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2022-12-10 22:15:23 / Modified: 22:50:46" itemprop="dateCreated datePublished" datetime="2022-12-10T22:15:23+00:00">2022-12-10</time>
-            </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">In</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E7%82%92%E8%8F%9C/" itemprop="url" rel="index"><span itemprop="name">炒菜</span></a>
-                </span>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="Author"><a href="#Author" class="headerlink" title="Author"></a>Author</h2><p>Post: JQ<br>Recipe: 77</p>
-<h2 id="成品"><a href="#成品" class="headerlink" title="成品"></a>成品</h2><p><img src="/../images/%E9%BB%91%E6%A4%92%E7%89%9B%E4%BB%94%E9%AA%A8/78173D5A-545C-4E81-9558-A4116236156F_1_105_c.jpeg" alt="摆盘"></p>
-<h2 id="用时"><a href="#用时" class="headerlink" title="用时"></a>用时</h2><p>30 分钟制作<br>30 分钟等待</p>
-<h2 id="配料表"><a href="#配料表" class="headerlink" title="配料表"></a>配料表</h2><ol>
-<li>新鲜牛仔骨 1000g</li>
-<li>黑椒粉 10g</li>
-<li>红洋葱 0.5-1 头</li>
-<li>彩椒 可选 1 个</li>
-<li>西兰花 可选 少许</li>
-<li>黑椒汁配料：蚝油 0.5 teaspoon，生抽 0.5 teaspoon，水 50ml，淀粉少许，糖 1 teaspoon，研磨黑椒粉（grind black pepper） 20g</li>
-</ol>
-<h2 id="制作过程"><a href="#制作过程" class="headerlink" title="制作过程"></a>制作过程</h2><h3 id="流程"><a href="#流程" class="headerlink" title="流程"></a>流程</h3><pre class="mermaid">gantt
-    title 总流程
-    dateFormat  HH:mm
-    axisFormat %H:%M
-    section High Level
-    备菜               :crit, a, 00:00, 10m
-    腌制牛肉            :crit, b, after a, 30m
-    炒菜               :crit, c, after b, 20m
-
-    section Detailed View
-    预处理             :a1, 00:00, 10m
-    腌制牛肉           :a2, after a1, 30m
-    炒牛仔骨           :a3, after a2, 10m
-    加洋葱             :a4, after a3, 5m
-    加黑椒汁收汁        :a5, after a4, 5m</pre>
-
-<h3 id="文字版"><a href="#文字版" class="headerlink" title="文字版"></a>文字版</h3><ol>
-<li>请直接购买厚度约 0.5-1cm的牛仔骨，砍断中间骨头，切成每块有半块骨头备用。</li>
-<li>牛仔骨加入黑椒，生抽腌制约 1 小时。</li>
-<li>洋葱切丝备用。</li>
-<li>调制黑椒汁：蚝油 0.5 teaspoon，生抽 0.5 teaspoon，水 50ml，淀粉少许，糖 1 teaspoon，研磨黑椒粉（grind black pepper） 20g</li>
-<li>使用平底锅，宽油，热锅冷油下腌好牛仔骨，提前沥干不要带水下锅。</li>
-<li>牛仔骨中火翻炒约 5-10 min 至产生足够焦化后，加入洋葱，继续中火翻炒至洋葱半生。如有可选材料比如彩椒，在炒完洋葱后加入。</li>
-<li>加入黑椒汁，中火略微收汁，即可装盘。西兰花等配菜焯水直接装盘，无需下锅。</li>
-</ol>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-
-  
-  <nav class="pagination">
-    <span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><a class="extend next" rel="next" href="/page/2/"><i class="fa fa-angle-right" aria-label="Next page"></i></a>
-  </nav>
-
-
-
-          </div>
-          
-
-<script>
-  window.addEventListener('tabs:register', () => {
-    let { activeClass } = CONFIG.comments;
-    if (CONFIG.comments.storage) {
-      activeClass = localStorage.getItem('comments_active') || activeClass;
-    }
-    if (activeClass) {
-      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
-      if (activeTab) {
-        activeTab.click();
-      }
-    }
-  });
-  if (CONFIG.comments.storage) {
-    window.addEventListener('tabs:click', event => {
-      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
-      let commentClass = event.target.classList[1];
-      localStorage.setItem('comments_active', commentClass);
-    });
-  }
-</script>
-
-        </div>
-          
-  
-  <div class="toggle sidebar-toggle">
-    <span class="toggle-line toggle-line-first"></span>
-    <span class="toggle-line toggle-line-middle"></span>
-    <span class="toggle-line toggle-line-last"></span>
-  </div>
-
-  <aside class="sidebar">
-    <div class="sidebar-inner">
-
-      <ul class="sidebar-nav motion-element">
-        <li class="sidebar-nav-toc">
-          Table of Contents
-        </li>
-        <li class="sidebar-nav-overview">
-          Overview
-        </li>
-      </ul>
-
-      <!--noindex-->
-      <div class="post-toc-wrap sidebar-panel">
-      </div>
-      <!--/noindex-->
-
-      <div class="site-overview-wrap sidebar-panel">
-        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
-  <p class="site-author-name" itemprop="name">Multi</p>
-  <div class="site-description" itemprop="description">Recipies and Ingredients</div>
-</div>
-<div class="site-state-wrap motion-element">
-  <nav class="site-state">
-      <div class="site-state-item site-state-posts">
-          <a href="/archives/">
+<link rel="stylesheet" href="/css/style.css">
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">🍳</span>
+        <span class="brand-text">The Cookbook<small>我们家的菜谱</small></span>
+      </a>
+      <nav class="nav">
         
-          <span class="site-state-item-count">13</span>
-          <span class="site-state-item-name">posts</span>
-        </a>
-      </div>
-      <div class="site-state-item site-state-categories">
-        <span class="site-state-item-count">10</span>
-        <span class="site-state-item-name">categories</span>
-      </div>
-      <div class="site-state-item site-state-tags">
-        <span class="site-state-item-count">3</span>
-        <span class="site-state-item-name">tags</span>
-      </div>
-  </nav>
-</div>
-
-
-
-      </div>
-
+          <a href="/">全部菜谱</a>
+        
+          <a href="/2022/12/07/%E8%8F%9C%E8%B0%B1%E4%B8%8A%E7%BA%BF%E4%BA%86%EF%BC%81/">待发布</a>
+        
+          <a href="https://github.com/JQ-Networks/The-Cookbook" target="_blank" rel="noopener">GitHub</a>
+        
+      </nav>
     </div>
-  </aside>
-  <div id="sidebar-dimmer"></div>
-
-
-      </div>
-    </main>
-
-    <footer class="footer">
-      <div class="footer-inner">
-        
-
-        
-
-<div class="copyright">
+  </header>
+  <main><div class="wrap">
+  <section class="hero">
+    <h1>今天吃什么？</h1>
+    <p>家里做过、做成功了的菜，都记在这里。</p>
+  </section>
   
-  &copy; 
-  <span itemprop="copyrightYear">2023</span>
-  <span class="with-love">
-    <i class="fa fa-heart"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">Multi</span>
+
+<section class="filters" id="filters">
+  <label class="search">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.39A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>
+    <input id="q" type="search" placeholder="搜菜名或食材，比如：牛肉、洋葱、土豆" autocomplete="off">
+  </label>
+  <div class="chip-row" data-group="cat">
+    <span class="chip-label">分类</span>
+    <button class="chip active" data-value="">全部</button>
+    <button class="chip" data-value="炖菜">炖菜 <em>3</em></button><button class="chip" data-value="西餐">西餐 <em>3</em></button><button class="chip" data-value="日料">日料 <em>2</em></button><button class="chip" data-value="炒菜">炒菜 <em>2</em></button><button class="chip" data-value="酱料">酱料 <em>1</em></button><button class="chip" data-value="墨西哥菜">墨西哥菜 <em>1</em></button><button class="chip" data-value="烧烤">烧烤 <em>1</em></button><button class="chip" data-value="面食">面食 <em>1</em></button><button class="chip" data-value="炖汤">炖汤 <em>1</em></button>
+  </div>
+  <div class="chip-row" data-group="time">
+    <span class="chip-label">用时</span>
+    <button class="chip active" data-value="">不限</button>
+    <button class="chip" data-value="30 分钟内">30 分钟内 <em>3</em></button><button class="chip" data-value="1 小时内">1 小时内 <em>4</em></button><button class="chip" data-value="1–3 小时">1–3 小时 <em>2</em></button><button class="chip" data-value="3 小时以上">3 小时以上 <em>4</em></button>
+  </div>
+  <div class="chip-row" data-group="author">
+    <span class="chip-label">作者</span>
+    <button class="chip active" data-value="">全部</button>
+    <button class="chip" data-value="JQ">JQ <em>9</em></button><button class="chip" data-value="77">77 <em>7</em></button><button class="chip" data-value="Sheron">Sheron <em>1</em></button>
+  </div>
+  <p class="count" id="count">共 13 道菜</p>
+</section>
+
+<section class="grid" id="grid">
+  
+<a class="card" href="/2026/11/30/%E9%BA%BB%E8%BE%A3%E9%A6%99%E9%94%85%E5%BA%95%E6%96%99/"
+   data-search="麻辣香锅底料 酱料 jq 油 菜籽油 ml 牛油火锅底料 g，掰碎 牛油 g（没有就再加半袋火锅底料） 酱料 郫县豆瓣 g，剁细 豆豉酱 g 糍粑辣椒（干辣椒共 g） 子弹头 g 石柱红 g 二荆条 g 灯笼椒 g 刀口辣椒（共 g） 二荆条 g 灯笼椒 g 子弹头 g 石柱红 g 姜蒜葱 姜末 g，分成两半 蒜末 g 洋葱 g，切丝 大葱 g，切段 香料 八角 个 香叶 片 草果 个，拍破去籽 小茴香 小勺 肉桂 两小段 调味 冰糖 g 加盐清酒 大勺 额外工具 厚底深汤锅（电灶可以垫一块导热板） 油温计 料理机（可选，用来打糍粑辣椒）"
+   data-cats="酱料"
+   data-authors="JQ"
+   data-time="3 小时以上">
+  <div class="card-img">
+    
+      <img src="/2026/11/30/%E9%BA%BB%E8%BE%A3%E9%A6%99%E9%94%85%E5%BA%95%E6%96%99/_thumb/%E6%88%90%E5%93%81%E5%88%86%E8%A3%85.jpeg.webp" alt="麻辣香锅底料" loading="lazy">
+    
+    <span class="badge-time">⏱ 3 小时 20 分</span>
+  </div>
+  <div class="card-body">
+    <h3>麻辣香锅底料</h3>
+    <div class="card-meta">
+      <span class="chip-sm">酱料</span>
+      <span class="by">by JQ</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2023/09/04/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%ADrev2/"
+   data-search="日式牛肉饭rev2 日料 jq 火锅肥牛片 g，提前解冻 洋葱半个 油葱酥 g 味啉 ml 清酒 （或者白料酒） ml 万字酱油 约 ml，依据口味添加 鲣鱼粉 （hondashi powder） g，依据口味添加 日式拌饭撒料 可选 西兰花胡萝卜配菜 可选 额外工具 煮面漏网 ![煮面漏网]( e e c f e cbd b bdb jpg)"
+   data-cats="日料"
+   data-authors="JQ"
+   data-time="1 小时内">
+  <div class="card-img">
+    
+      <img src="/2023/09/04/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%ADrev2/_thumb/46E4C79B-BEA8-4B61-B825-69B1B2408B15_1_105_c.jpeg.webp" alt="日式牛肉饭rev2" loading="lazy">
+    
+    <span class="badge-time">⏱ 45 分钟</span>
+  </div>
+  <div class="card-body">
+    <h3>日式牛肉饭rev2</h3>
+    <div class="card-meta">
+      <span class="chip-sm">日料</span>
+      <span class="by">by JQ</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2023/01/27/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/"
+   data-search="慢煮牛仔骨 炖菜 西餐 77 english cut beef short rib 竖切牛仔骨 g。 西芹，胡萝卜，西红柿各 个。 红酒 ml。 rosemary（迷迭香），thyme（百里香）各少许。 beef stock 牛骨汤 l。 盐，黑胡椒依据口味添加。 摆盘可选用甜味水果，如苹果，橙子。"
+   data-cats="炖菜|西餐"
+   data-authors="77"
+   data-time="3 小时以上">
+  <div class="card-img">
+    
+      <img src="/2023/01/27/%E6%85%A2%E7%85%AE%E7%89%9B%E4%BB%94%E9%AA%A8/_thumb/photo_2023-01-27%2001.25.19.jpeg.webp" alt="慢煮牛仔骨" loading="lazy">
+    
+    <span class="badge-time">⏱ 3 小时 35 分</span>
+  </div>
+  <div class="card-body">
+    <h3>慢煮牛仔骨</h3>
+    <div class="card-meta">
+      <span class="chip-sm">炖菜</span><span class="chip-sm">西餐</span>
+      <span class="by">by 77</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2023/01/27/%E6%B0%B4%E6%B5%B4%E4%BA%94%E5%88%86%E7%86%9F%E7%89%9B%E6%8E%92/"
+   data-search="水浴五分熟牛排 西餐 jq 牛排一块，可以选择 rib eye （肋眼牛排），new york strip （不知道叫啥），带不带骨头皆可，水浴不会出现带骨头不好煎熟的问题。 rosemary （迷迭香） 一棵。 黄油一块。 蒜两瓣。 盐少许，海盐更佳。 现磨黑椒依据个人口味添加，可以用黑椒粉替代。现磨黑椒味道更浓。 (可选)配菜，可以用 asparagus（芦笋）/西兰花/玉米粒/胡萝卜等等。芦笋直接炒熟，其他蒸熟/煮熟即可。"
+   data-cats="西餐"
+   data-authors="JQ"
+   data-time="1–3 小时">
+  <div class="card-img">
+    
+      <img src="/2023/01/27/%E6%B0%B4%E6%B5%B4%E4%BA%94%E5%88%86%E7%86%9F%E7%89%9B%E6%8E%92/_thumb/E96A526B-EF75-4DBD-9169-C65534D665FF_1_105_c.jpeg.webp" alt="水浴五分熟牛排" loading="lazy">
+    
+    <span class="badge-time">⏱ 2 小时 15 分</span>
+  </div>
+  <div class="card-body">
+    <h3>水浴五分熟牛排</h3>
+    <div class="card-meta">
+      <span class="chip-sm">西餐</span>
+      <span class="by">by JQ</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2023/01/24/%E8%8A%92%E6%9E%9C%E5%93%88%E7%93%A6%E9%82%A3%E8%BE%A3%E9%85%B1%E9%B8%A1%E8%83%B8/"
+   data-search="芒果哈瓦那辣酱鸡胸 墨西哥菜 sheron 鸡胸肉（换成鸡翅鸡腿也完全 ok） 蒜粉 洋葱粉 芒果哈瓦那辣酱 mango habanero sauce 黄油 糖（备选） 辣椒粉（备选）"
+   data-cats="墨西哥菜"
+   data-authors="Sheron"
+   data-time="30 分钟内">
+  <div class="card-img">
+    
+      <div class="placeholder" aria-hidden="true"><span>芒</span></div>
+    
+    <span class="badge-time">⏱ 30 分钟</span>
+  </div>
+  <div class="card-body">
+    <h3>芒果哈瓦那辣酱鸡胸</h3>
+    <div class="card-meta">
+      <span class="chip-sm">墨西哥菜</span>
+      <span class="by">by Sheron</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2022/12/28/%E6%91%87%E6%91%87%E7%BE%8A%E8%85%BF/"
+   data-search="摇摇羊腿 烧烤 jq 77 羊腿 根。 紫洋葱 个。 姜 g。 料酒 ml。 生抽 ml，约和料酒 ： 。 小米椒 个。"
+   data-cats="烧烤"
+   data-authors="JQ|77"
+   data-time="3 小时以上">
+  <div class="card-img">
+    
+      <img src="/2022/12/28/%E6%91%87%E6%91%87%E7%BE%8A%E8%85%BF/_thumb/7B9957AF-78C6-486C-8670-E5AE5F456E6B_1_105_c.jpeg.webp" alt="摇摇羊腿" loading="lazy">
+    
+    <span class="badge-time">⏱ 13 小时 10 分</span>
+  </div>
+  <div class="card-body">
+    <h3>摇摇羊腿</h3>
+    <div class="card-meta">
+      <span class="chip-sm">烧烤</span>
+      <span class="by">by JQ &amp; 77</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2022/12/22/%E6%B5%B7%E9%B2%9C%E6%84%8F%E9%9D%A2/"
+   data-search="海鲜意面 面食 西餐 jq 77 鱿鱼须 g。 贻贝和蛤（mussels and clams）各约 个。 鲜虾 g，可以用虾仁。 青红椒 g。 洋葱半个。 樱桃番茄 个/大番茄一个。 蒜两瓣，切末。 白葡萄酒 ml。 罗勒叶 （basil）适量。 新鲜的粉状帕玛森芝士（parmesan） g。 ![parmesan]( h c webp)"
+   data-cats="面食|西餐"
+   data-authors="JQ|77"
+   data-time="1 小时内">
+  <div class="card-img">
+    
+      <img src="/2022/12/22/%E6%B5%B7%E9%B2%9C%E6%84%8F%E9%9D%A2/_thumb/2B25959D-B7DE-4BB0-93C8-336C3ABB16AD.jpg.webp" alt="海鲜意面" loading="lazy">
+    
+    <span class="badge-time">⏱ 51 分钟</span>
+  </div>
+  <div class="card-body">
+    <h3>海鲜意面</h3>
+    <div class="card-meta">
+      <span class="chip-sm">面食</span><span class="chip-sm">西餐</span>
+      <span class="by">by JQ &amp; 77</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2022/12/22/%E7%AB%B9%E7%AC%99%E5%86%AC%E7%93%9C%E6%8E%92%E9%AA%A8%E6%B1%A4/"
+   data-search="竹笙冬瓜排骨汤 炖汤 jq 77 小排骨 g。可选棒骨/扇骨。 冬瓜 g。 竹笙一袋。 大葱一根。 姜 g，切成正方体丁。 白胡椒粉适量，盐按口味添加，味精少量。"
+   data-cats="炖汤"
+   data-authors="JQ|77"
+   data-time="1–3 小时">
+  <div class="card-img">
+    
+      <img src="/2022/12/22/%E7%AB%B9%E7%AC%99%E5%86%AC%E7%93%9C%E6%8E%92%E9%AA%A8%E6%B1%A4/_thumb/5A0752BC-EF10-4037-A786-EA3F1F90D052_1_105_c.jpeg.webp" alt="竹笙冬瓜排骨汤" loading="lazy">
+    
+    <span class="badge-time">⏱ 1 小时 25 分</span>
+  </div>
+  <div class="card-body">
+    <h3>竹笙冬瓜排骨汤</h3>
+    <div class="card-meta">
+      <span class="chip-sm">炖汤</span>
+      <span class="by">by JQ &amp; 77</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2022/12/15/%E8%91%B1%E7%88%86%E7%BE%8A%E8%82%89/"
+   data-search="葱爆羊肉 炒菜 jq 77 羊肉片 g，提前解冻。 大葱 g，歇着切成段，每段约 cm。 姜 g，切丝。 花椒 g，青花椒大红袍花椒均可。 白糖 g，生抽适量，依据口味调节，十三香粉（可用孜然粉替代）适量，料酒 ml，白胡椒粉适量。 ![alt text]( caebe f e f fb dd_ _ _c jpeg)"
+   data-cats="炒菜"
+   data-authors="JQ|77"
+   data-time="30 分钟内">
+  <div class="card-img">
+    
+      <img src="/2022/12/15/%E8%91%B1%E7%88%86%E7%BE%8A%E8%82%89/_thumb/1DD87FC7-3003-49C4-BA3E-E3D12B978E86_1_105_c.jpeg.webp" alt="葱爆羊肉" loading="lazy">
+    
+    <span class="badge-time">⏱ 20 分钟</span>
+  </div>
+  <div class="card-body">
+    <h3>葱爆羊肉</h3>
+    <div class="card-meta">
+      <span class="chip-sm">炒菜</span>
+      <span class="by">by JQ &amp; 77</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2022/12/10/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%AD/"
+   data-search="日式牛肉饭 日料 jq 火锅肥牛片 g，提前解冻 洋葱半个 味啉 ml 清酒 （或者白料酒） ml 万字酱油 约 ml，依据口味添加 鲣鱼粉 （hondashi powder） g 日式拌饭撒料 可选 西兰花胡萝卜配菜 可选 额外工具 煮面漏网 ![煮面漏网]( e e c f e cbd b bdb jpg)"
+   data-cats="日料"
+   data-authors="JQ"
+   data-time="30 分钟内">
+  <div class="card-img">
+    
+      <img src="/2022/12/10/%E6%97%A5%E5%BC%8F%E7%89%9B%E8%82%89%E9%A5%AD/_thumb/9B6F14D0-8013-4BFF-9B0C-DE1F84AE61CF_1_105_c.jpeg.webp" alt="日式牛肉饭" loading="lazy">
+    
+    <span class="badge-time">⏱ 20 分钟</span>
+  </div>
+  <div class="card-body">
+    <h3>日式牛肉饭</h3>
+    <div class="card-meta">
+      <span class="chip-sm">日料</span>
+      <span class="by">by JQ</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2022/12/10/%E9%BB%91%E6%A4%92%E7%89%9B%E4%BB%94%E9%AA%A8/"
+   data-search="黑椒牛仔骨 炒菜 77 新鲜牛仔骨 g 黑椒粉 g 红洋葱 头 彩椒 可选 个 西兰花 可选 少许 黑椒汁配料：蚝油 teaspoon，生抽 teaspoon，水 ml，淀粉少许，糖 teaspoon，研磨黑椒粉（grind black pepper） g"
+   data-cats="炒菜"
+   data-authors="77"
+   data-time="1 小时内">
+  <div class="card-img">
+    
+      <img src="/2022/12/10/%E9%BB%91%E6%A4%92%E7%89%9B%E4%BB%94%E9%AA%A8/_thumb/78173D5A-545C-4E81-9558-A4116236156F_1_105_c.jpeg.webp" alt="黑椒牛仔骨" loading="lazy">
+    
+    <span class="badge-time">⏱ 1 小时</span>
+  </div>
+  <div class="card-body">
+    <h3>黑椒牛仔骨</h3>
+    <div class="card-meta">
+      <span class="chip-sm">炒菜</span>
+      <span class="by">by 77</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2022/12/10/%E5%9C%9F%E8%B1%86%E7%89%9B%E5%9D%91%E8%85%A9/"
+   data-search="土豆牛坑腩 炖菜 77 土豆 个 牛坑腩（去骨牛肋排，boneless beef short ribs） g g 牛角椒 个 青花椒 g ，葱少量，姜 g，蒜三瓣（可选），豆瓣酱 g （ teaspoon）"
+   data-cats="炖菜"
+   data-authors="77"
+   data-time="1 小时内">
+  <div class="card-img">
+    
+      <img src="/2022/12/10/%E5%9C%9F%E8%B1%86%E7%89%9B%E5%9D%91%E8%85%A9/_thumb/8AEB3DEB-54AD-419A-9B0A-0C5BC7C7F3D3_1_105_c.jpeg.webp" alt="土豆牛坑腩" loading="lazy">
+    
+    <span class="badge-time">⏱ 1 小时</span>
+  </div>
+  <div class="card-body">
+    <h3>土豆牛坑腩</h3>
+    <div class="card-meta">
+      <span class="chip-sm">炖菜</span>
+      <span class="by">by 77</span>
+    </div>
+  </div>
+</a>
+
+<a class="card" href="/2022/12/07/%E5%8F%B0%E6%B9%BE%E5%8D%A4%E8%82%89%E9%A5%AD/"
+   data-search="台湾卤肉饭 炖菜 jq 主菜 肥瘦相间的大块带皮五花肉，最好纹理均匀，不要有太厚的肥肉，每单位 g。 足量的姜，每单位 g （拇指大小）。 大料，一个。 油葱酥 （油炸洋葱碎）， g 。 金兰油膏，每单位 ml ，可根据鲜度和口味适量多加。 生抽，根据口味轻重调节咸度。 冰糖，大概五六粒， g g 。 白胡椒粉，少许，约 g 。 十三香，少许，约 g 。 白料酒，约 g 。 豆腐干，可选，少量，切成 cm 的正方体。 味精，可选。 鸡蛋，数量任意，煮好剥开备用。煮约 分钟，之后置入冰水中冷却，然后剥开。 高汤（可以买现成的猪骨高汤） 猪棒骨 g。 猪肩胛骨 g。 鸡汤一罐/鸡架一只。"
+   data-cats="炖菜"
+   data-authors="JQ"
+   data-time="3 小时以上">
+  <div class="card-img">
+    
+      <img src="/2022/12/07/%E5%8F%B0%E6%B9%BE%E5%8D%A4%E8%82%89%E9%A5%AD/_thumb/AC688C3A-1F06-4C5C-AE1C-1757ABE83293_1_201_a.jpeg.webp" alt="台湾卤肉饭" loading="lazy">
+    
+    <span class="badge-time">⏱ 4 小时 30 分</span>
+  </div>
+  <div class="card-body">
+    <h3>台湾卤肉饭</h3>
+    <div class="card-meta">
+      <span class="chip-sm">炖菜</span>
+      <span class="by">by JQ</span>
+    </div>
+  </div>
+</a>
+
+</section>
+<p class="empty" id="empty" hidden>没找到，换个关键词试试？</p>
+
 </div>
-  <div class="powered-by">Powered by <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> & <a href="https://muse.theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Muse</a>
-  </div>
-
-        
-
-
-
-
-
-
-
-
-      </div>
-    </footer>
-  </div>
-
+</main>
+  <footer class="site-footer">
+    <div class="wrap">© 2026 The Cookbook · 用 Hexo 生成</div>
+  </footer>
   
-  <script src="/lib/anime.min.js"></script>
-  <script src="/lib/velocity/velocity.min.js"></script>
-  <script src="/lib/velocity/velocity.ui.min.js"></script>
-
-<script src="/js/utils.js"></script>
-
-<script src="/js/motion.js"></script>
-
-
-<script src="/js/schemes/muse.js"></script>
-
-
-<script src="/js/next-boot.js"></script>
-
-
-
-
-  
-
-
-
-
-  
-<script src="/js/local-search.js"></script>
-
-
-
-
-
-
-
-
-
-
-
-<script>
-if (document.querySelectorAll('pre.mermaid').length) {
-  NexT.utils.getScript('//cdnjs.cloudflare.com/ajax/libs/mermaid/9.2.2/mermaid.min.js', () => {
-    mermaid.initialize({
-      theme    : 'forest',
-      logLevel : 3,
-      flowchart: { curve     : 'linear' },
-      gantt    : { axisFormat: '%m/%d/%Y' },
-      sequence : { actorMargin: 50 }
-    });
-  }, window.mermaid);
-}
-</script>
-
-
-  
-
-  
+<script src="/js/app.js"></script>
 
 </body>
 </html>
