@@ -5,7 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <% const pageTitle = page.title ? page.title + ' · ' + config.title : (page.category ? page.category + ' · ' + config.title : (page.tag ? page.tag + ' · ' + config.title : config.title)); %>
   <title><%= pageTitle %></title>
-  <meta name="description" content="<%= page.description || config.description %>">
+  <%
+    // 分享预览（微信 / iMessage / Slack 等读取 Open Graph 标签）
+    let ogTitle = config.title + ' · ' + config.subtitle;
+    let ogDesc = config.description;
+    let ogImage = full_url_for('/og-cover.jpg');
+    let ogType = 'website';
+    if (is_post() && is_recipe(page)) {
+      const m = recipe_meta(page);
+      ogTitle = page.title + ' · ' + config.title;
+      ogDesc = m.description || [m.shortTime && ('用时 ' + m.shortTime), m.categories.join(' / '), m.authors.length && ('by ' + m.authors.join(' & '))].filter(Boolean).join(' · ');
+      if (m.coverOriginal) ogImage = full_url_for(m.coverOriginal);
+      ogType = 'article';
+    } else if (page.title) {
+      ogTitle = pageTitle;
+    }
+    const pageUrl = full_url_for((page.path || '').replace(/index\.html$/, ''));
+  %>
+  <meta name="description" content="<%= ogDesc %>">
+  <meta property="og:site_name" content="<%= config.title %>">
+  <meta property="og:type" content="<%= ogType %>">
+  <meta property="og:title" content="<%= ogTitle %>">
+  <meta property="og:description" content="<%= ogDesc %>">
+  <meta property="og:url" content="<%= pageUrl %>">
+  <meta property="og:image" content="<%= ogImage %>">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="<%= pageUrl %>">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍳</text></svg>">
   <%- css('css/style.css') %>

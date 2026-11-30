@@ -77,10 +77,11 @@ function urls(ctx, post, src, size) {
   return { original, resized };
 }
 
-hexo.extend.helper.register('cover_url', function(post, src) {
+hexo.extend.helper.register('cover_url', function(post, src, size = '_thumb') {
   if (!src) return '';
-  const u = urls(this, post, src, '_thumb');
-  return u ? u.resized : this.url_for(src);
+  const u = urls(this, post, src, size === 'original' ? '_md' : size);
+  if (!u) return this.url_for(src);
+  return size === 'original' ? u.original : u.resized;
 });
 
 // 正文里的 <img>：换成 1600 宽的 webp，外面包一层链接指向原图

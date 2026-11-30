@@ -40,6 +40,8 @@ Raw photos and notes for recipes not written yet can be dropped in [_inbox/](_in
 
 The site theme lives in [themes/cookbook](themes/cookbook) (no submodule).
 
+The home page link-preview image is `source/og-cover.jpg`. To change the photos on it, edit and run `node tools/make-og-cover.js` locally (needs macOS Chinese fonts), then commit the result.
+
 ### Publish
 
 ```

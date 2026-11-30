@@ -85,6 +85,7 @@ hexo.extend.helper.register('recipe_meta', function(post) {
   const bucket = !minutes ? '' : minutes <= 30 ? '30 分钟内' : minutes <= 60 ? '1 小时内' : minutes <= 180 ? '1–3 小时' : '3 小时以上';
   return {
     cover: this.cover_url(post, cover),
+    coverOriginal: this.cover_url(post, cover, 'original'),
     minutes,
     bucket,
     time: timeText,
