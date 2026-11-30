@@ -280,4 +280,38 @@
   document.addEventListener('pointerdown', unlockAudio, { once: true });
   setInterval(tick, 1000);
   tick(); syncWake();
+
+  // ---------- 分享：手机弹系统分享面板，电脑复制「菜名 + 中文链接」 ----------
+  var shareBtn = document.getElementById('share-btn');
+  if (shareBtn) {
+    var label = shareBtn.querySelector('span');
+    var flash = function (text) {
+      label.textContent = text;
+      shareBtn.classList.add('done');
+      clearTimeout(flash.t);
+      flash.t = setTimeout(function () { label.textContent = '分享'; shareBtn.classList.remove('done'); }, 2000);
+    };
+    var copyText = function (text) {
+      if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        ok ? resolve() : reject();
+      });
+    };
+    shareBtn.addEventListener('click', function () {
+      var title = shareBtn.dataset.title;
+      var url = location.origin + location.pathname;
+      try { url = decodeURI(url); } catch (e) {}
+      var touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+      if (touch && navigator.share) {
+        navigator.share({ title: title, url: url }).catch(function () {});
+        return;
+      }
+      copyText(title + ' ' + url).then(function () { flash('已复制链接'); }, function () { flash('复制失败'); });
+    });
+  }
 })();

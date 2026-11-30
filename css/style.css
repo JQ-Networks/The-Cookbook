@@ -37,6 +37,7 @@ body {
   font: 16px/1.7 var(--sans);
 }
 img { max-width: 100%; height: auto; }
+button, a { -webkit-tap-highlight-color: transparent; }
 a { color: var(--accent-text); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
@@ -248,8 +249,17 @@ a:hover { text-decoration: underline; }
 }
 
 /* wake lock */
+.head-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.share-btn {
+  font: inherit; font-size: 14px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  padding: 6px 14px 6px 12px; border-radius: 999px; transition: .15s;
+}
+.share-btn:hover { border-color: var(--accent); color: var(--accent-text); }
+.share-btn.done { background: var(--accent); border-color: var(--accent); color: #fff; }
 .wake-btn {
-  margin-top: 14px; font: inherit; font-size: 14px; cursor: pointer;
+  font: inherit; font-size: 14px; cursor: pointer;
   display: inline-flex; align-items: center; gap: 8px;
   border: 1px solid var(--line); background: var(--surface); color: var(--text);
   padding: 6px 14px 6px 10px; border-radius: 999px;
