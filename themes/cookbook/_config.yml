@@ -2,7 +2,5 @@
 nav:
   - name: 全部菜谱
     path: /
-  - name: 待发布
-    path: /2022/12/07/菜谱上线了！/
   - name: GitHub
     path: https://github.com/JQ-Networks/The-Cookbook
