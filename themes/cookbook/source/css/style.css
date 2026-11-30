@@ -297,3 +297,12 @@ body.has-dock { padding-bottom: 120px; }
   .timer-dock { left: 8px; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); width: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .timer.done { animation: none; } }
+
+/* 步骤里的照片：限高，多张并排 */
+.steps p:has(> .img-link) { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.steps .img-link img { max-height: 220px; width: auto; max-width: 100%; margin: 0; }
+@media (max-width: 560px) {
+  .steps p:has(> .img-link) { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .steps .img-link { flex: 0 0 auto; scroll-snap-align: start; max-width: 85%; }
+  .steps .img-link img { max-height: 240px; }
+}
